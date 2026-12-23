@@ -1,0 +1,104 @@
+{
+  "self_play": {
+    "games": 60,
+    "mean_game_length_plies": 231.48333333333332,
+    "median_game_length_plies": 260.5,
+    "terminations": {
+      "checkmate": 15,
+      "max_plies": 23,
+      "threefold_repetition": 7,
+      "insufficient_material": 5,
+      "stalemate": 9,
+      "fifty_moves": 1
+    },
+    "results": {
+      "0-1": 8,
+      "*": 23,
+      "1/2-1/2": 22,
+      "1-0": 7
+    },
+    "fallback_rate": 0.00028799769601843187,
+    "distinct_games_share": 1.0,
+    "most_common_first_4_plies": [
+      [
+        "e2e4 e7e5 g1f3 b8c6",
+        5
+      ],
+      [
+        "e2e4 e7e5 b1c3 d7d5",
+        4
+      ],
+      [
+        "e2e4 e7e5 b1c3 g8f6",
+        4
+      ],
+      [
+        "e2e4 e7e5 b1c3 b8c6",
+        4
+      ],
+      [
+        "e2e4 b8c6 b1c3 e7e5",
+        3
+      ]
+    ],
+    "profile": {
+      "games": 120,
+      "own_moves_per_game": 115.74166666666666,
+      "capture_rate": 0.10655914752681979,
+      "check_rate": 0.07106343149254805,
+      "pawn_move_share": 0.1735906112751098,
+      "king_move_share": 0.30441356469148245,
+      "promotions_per_game": 1.125,
+      "shuffle_back_rate": 0.0533515731874145,
+      "castled_game_share": 0.7333333333333333,
+      "mean_castle_move_number": 10.454545454545455,
+      "minors_developed_by_move_8": 2.8916666666666666,
+      "queen_moved_by_move_8_share": 0.4083333333333333,
+      "reached_endgame_share": 0.875,
+      "piece_move_share": {
+        "bishop": 0.09503923968608251,
+        "king": 0.30441356469148245,
+        "knight": 0.09028727770177838,
+        "pawn": 0.1735906112751098,
+        "queen": 0.17654258765929873,
+        "rook": 0.1601267189862481
+      },
+      "first_move_as_white": {
+        "e4": 45,
+        "d4": 11,
+        "Nf3": 2,
+        "Nc3": 2
+      }
+    }
+  },
+  "historical": {
+    "games": 830,
+    "own_moves_per_game": 31.86024096385542,
+    "capture_rate": 0.22523067614581757,
+    "check_rate": 0.10399334442595674,
+    "pawn_move_share": 0.2456133716533051,
+    "king_move_share": 0.16071698684011496,
+    "promotions_per_game": 0.05301204819277108,
+    "shuffle_back_rate": 0.022160036303131146,
+    "castled_game_share": 0.727710843373494,
+    "mean_castle_move_number": 11.822847682119205,
+    "minors_developed_by_move_8": 2.7819277108433735,
+    "queen_moved_by_move_8_share": 0.41325301204819276,
+    "reached_endgame_share": 0.3578313253012048,
+    "piece_move_share": {
+      "bishop": 0.14332173649977312,
+      "king": 0.16071698684011496,
+      "knight": 0.18060807744667978,
+      "pawn": 0.2456133716533051,
+      "queen": 0.16264559068219633,
+      "rook": 0.10709423687793072
+    },
+    "first_move_as_white": {
+      "e4": 401,
+      "d4": 9,
+      "d3": 1,
+      "f4": 1,
+      "e3": 1
+    }
+  }
+}

@@ -1,0 +1,61 @@
+# ---------- Secrets / environment ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- Node / frontend ----------
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ---------- Data (can be large and personal) ----------
+data/raw/*
+data/processed/*
+data/selected_games/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/selected_games/.gitkeep
+
+# ---------- Trained model artifacts ----------
+models/krith_700/*
+models/krith_1500/*
+!models/krith_700/.gitkeep
+!models/krith_1500/.gitkeep
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+
+# ---------- Stockfish binaries (install separately) ----------
+stockfish/
+*.exe
+
+# ---------- Local database / docker volumes ----------
+*.sqlite3
+*.db
+pgdata/

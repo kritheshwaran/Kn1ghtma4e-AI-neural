@@ -1,0 +1,5 @@
+# Optional: only needed for the neural Krith 700 (pretraining / fine-tuning / playing with it).
+# On Google Colab, PyTorch is already installed; run: pip install zstandard requests python-chess
+torch>=2.2
+zstandard>=0.22
+requests>=2.31
